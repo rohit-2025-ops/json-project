@@ -1,0 +1,41 @@
+{
+  "additionalProperties": false,
+  "description": "What the model must return. No extra keys and no type coercion.",
+  "properties": {
+    "category": {
+      "enum": [
+        "billing",
+        "delivery",
+        "technical",
+        "account",
+        "product",
+        "other"
+      ],
+      "title": "Category",
+      "type": "string"
+    },
+    "priority": {
+      "enum": [
+        "high",
+        "medium",
+        "low"
+      ],
+      "title": "Priority",
+      "type": "string"
+    },
+    "summary": {
+      "description": "At most 20 words",
+      "maxLength": 200,
+      "minLength": 1,
+      "title": "Summary",
+      "type": "string"
+    }
+  },
+  "required": [
+    "category",
+    "priority",
+    "summary"
+  ],
+  "title": "Ticket",
+  "type": "object"
+}
